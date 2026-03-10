@@ -1,4 +1,4 @@
-print('Ahorro mensual')
+print('Ahorro Mensual')
 
 weeklySaves = input('Cuánto ahorras cada semana: $')
 
