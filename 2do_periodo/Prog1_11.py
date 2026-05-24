@@ -15,8 +15,8 @@ for name in ["Aldo Gael Durán Martínez", "José Santiago Guerrero", "Sebastiá
     print(name)
 
 print("Nombres ficticios:")
-for name2 in ["Aldo: Chernaru", "Santiago: Saniwowking", "Sebastián: Taquito", "Angel: Zurgizer"]:
-    print(name2)
+for fakeName in ["Aldo: Chernaru", "Santiago: Saniwowking", "Sebastián: Taquito", "Angel: Zurgizer"]:
+    print(fakeName)
 
 print("Centro de Bachillerato Tecnológico industrial y de servicios No. 226")
 

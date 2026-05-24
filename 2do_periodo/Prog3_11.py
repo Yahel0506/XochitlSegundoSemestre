@@ -8,7 +8,6 @@
 # Centro de Bachillerato Tecnológico industrial y de servicios No. 226
 # 2°A Programación con Python
 
-# main.py
 import tkinter as tk
 from tkinter import filedialog, messagebox
 from importlib import import_module
